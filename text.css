@@ -1,0 +1,58 @@
+ body {
+     padding: 0px;
+     margin: 0px;
+     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+     background: #FF512F;
+     /* fallback for old browsers */
+     background: -webkit-linear-gradient(to right, #DD2476, #FF512F);
+     /* Chrome 10-25, Safari 5.1-6 */
+     background: linear-gradient(to right, #DD2476, #FF512F);
+     /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     height: 100vh;
+ }
+
+ .container {
+     padding: 20px;
+     border-radius: 10px;
+     background: rgba(255, 255, 255, 0.5);
+     width: 85%;
+     max-width: 500px;
+     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+ }
+
+ h1 {
+     text-align: center;
+ }
+
+ .input-container {
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     font-weight: 700;
+     font-size: 18px;
+ }
+
+ .input {
+     width: 70%;
+     padding: 10px;
+     font-size: 18px;
+     border-radius: 5px;
+     border: none;
+     outline: none;
+     background: rgba(255, 255, 255, 0.5);
+     background-color: rgba(255, 255, 255, 0.7);
+     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+     margin-right: 25px;
+ }
+
+ #error {
+     color: rgba(130, 1, 1, 0.825);
+     font-size: 18px;
+ }
+
+ .para {
+     font-size: 18px;
+ }
